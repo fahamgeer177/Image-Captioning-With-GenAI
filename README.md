@@ -2,6 +2,8 @@
 
 Generate captions for images using BLIP/BLIP2 models from Hugging Face Transformers. This project includes multiple scripts for local images, web page images, and a simple Gradio app interface.
 
+https://github.com/user-attachments/assets/605b69fc-951e-428a-9156-20c4ea3e93cd
+
 ## ✨ Features
 
 - 🧠 AI-powered image captioning with BLIP and BLIP2 models
